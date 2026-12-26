@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('wica-webshit');
+  protected readonly title = signal('Wica-Website');
 }
