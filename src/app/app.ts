@@ -1,17 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { NgOptimizedImage } from '@angular/common';
+import { Header } from './header/header';
 
 @Component({
-  imports: [NgOptimizedImage],
-  selector: "logo",
-  standalone: true,
-  template: `<img ngSrc="images/logo.png" alt="dsadasdas" width="500" height="500"/>`,
-})
-export class logo {}
-
-@Component({
-  imports: [RouterOutlet, logo],
+  imports: [RouterOutlet, Header, NgOptimizedImage],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
