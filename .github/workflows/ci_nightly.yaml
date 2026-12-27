@@ -28,7 +28,7 @@ jobs:
           context: .
           push: true
           build-args: |
-            BUILD_TAG="Nightly"
+            BUILD_TAG=Nightly
             BUILD_HASH=${{ github.sha }}
           tags: |
             ${{ vars.REGISTRY_HOST }}/wica/frontend:nightly
