@@ -80,13 +80,3 @@ main {
     width: 35%;
     height: 35%;
 }
-
-.footer {
-    bottom: 0;
-    background-color: oklch(94.914% 0.01132 269.57 / 0);
-    backdrop-filter: blur(8px);
-    color: var(--weathergirl-white);
-    text-align: center;
-    padding: 1rem;
-    margin-top: 200px;
-}
