@@ -1,8 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { NgOptimizedImage } from '@angular/common';
+import { Header } from './header/header';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Header, NgOptimizedImage],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
