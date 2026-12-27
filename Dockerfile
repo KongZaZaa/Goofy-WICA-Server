@@ -2,11 +2,14 @@
 
 FROM node:22 AS builder
 
+ARG BUILD_TAG=DEV BUILD
+ARG BUILD_HASH=0000000000
+
 WORKDIR /build
 COPY . . 
 
 RUN npm ci
-RUN npm run build
+RUN BUILD_TAG="$BUILD_TAG" BUILD_HASH="$BUILD_HASH" npm run build
 
 
 # Runtime
