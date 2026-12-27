@@ -6,18 +6,13 @@ import { dirname, join } from 'node:path'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const footerPath = join(root, 'src', 'app', 'footer', 'footer.ts')
 
-const tag = execFileSync('git', ['describe', '--tags', '--always'], {
-  cwd: root,
-  encoding: 'utf8',
-}).trim()
 const hash = execFileSync('git', ['rev-parse', '--short=10', 'HEAD'], {
   cwd: root,
   encoding: 'utf8',
 }).trim()
 
-const version = `${tag}, ${hash}`
 const footer = readFileSync(footerPath, 'utf8')
-const updated = footer.replace(/buildVer\s*=\s*"[^"]*"/, `buildVer = "${version}"`)
+const updated = footer.replace(/buildVer\s*=\s*"[^"]*"/, `buildVer = "${hash}"`)
 
 if (updated === footer) {
   throw new Error(`Could not find buildVer assignment in ${footerPath}`)

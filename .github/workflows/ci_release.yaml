@@ -1,8 +1,8 @@
-name: CI (Release build)
+name: CI
 
 on:
-  release:
-    types: [ published ]
+  push:
+    branches: [main]
 
 jobs:
   build:
