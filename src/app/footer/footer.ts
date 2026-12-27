@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { NgOptimizedImage } from '@angular/common';
 @Component({
-  imports: [],
+  imports: [NgOptimizedImage],
   selector: 'app-footer',
   styleUrl: './footer.css',
   templateUrl: './footer.html',
