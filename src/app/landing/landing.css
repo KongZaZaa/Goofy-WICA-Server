@@ -16,17 +16,52 @@
     font-size: 5vw;
 }
 
-.title-container {
+.billboard {
+    width: 100dvw;
+    filter: drop-shadow(0 4px 8px rgb(0, 0, 0));
+    display: inline-block;
+    flex-direction: row;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    justify-content: center;
+
+    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    box-sizing: border-box;
+    color:white;
+    font-size: 5vw;
+}
+
+.window-title-container {
     display: flex;
     flex-direction: column;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-
 }
 
-.title {
+.billboard-title-container {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.window-title {
     margin-top: 10dvh;
     margin-left: 0.1dvw;
+}
+
+.billboard-title {
+    font-size: 110%;
+    margin-bottom: -3%;
+}
+
+.full-name {
+    font-size: 60%;
+    margin-bottom: 5%;
 }
 
 .subtitle {
@@ -53,9 +88,14 @@
     height: 45%;
 }
 
-.banner {
+.window-banner {
     margin-top: 10dvh;
-    margin-left: 10%;  
+    margin-right: 10%;
     width: 35%;
     height: 35%;
+}
+
+.billboard-banner {
+    width: 100%;
+    height: auto;
 }
