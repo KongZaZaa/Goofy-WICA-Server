@@ -1,0 +1,35 @@
+name: CI (Nightly)
+
+on:
+  push:
+    branches: [main]
+    tags: ['*']
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - uses: actions/checkout@v4
+        
+      - name: Log into a Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ vars.REGISTRY_HOST }}
+          username: ${{ vars.REGISTRY_USERNAME }}
+          password: ${{ secrets.REGISTRY_PASSWORD }}
+
+      - name: Build and push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          build-args: |
+            BUILD_TAG=Nightly
+            BUILD_HASH=${{ github.sha }}
+          tags: |
+            ${{ vars.REGISTRY_HOST }}/wica/frontend:nightly
+            ${{ vars.REGISTRY_HOST }}/wica/frontend:${{ github.ref_name }}
