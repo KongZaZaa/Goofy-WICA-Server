@@ -6,19 +6,8 @@ import { dirname, join } from 'node:path'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const footerPath = join(root, 'src', 'app', 'footer', 'footer.ts')
 
-const tag =
-  process.env.BUILD_TAG ??
-  execFileSync('git', ['describe', '--tags', '--always'], {
-    cwd: root,
-    encoding: 'utf8',
-  }).trim()
-const hash =
-  (process.env.BUILD_HASH ??
-    execFileSync('git', ['rev-parse', 'HEAD'], {
-      cwd: root,
-      encoding: 'utf8',
-    }).trim())
-    .slice(0, 10)
+const tag  = process.env.BUILD_TAG
+const hash = process.env.BUILD_HASH
 
 const version = `${tag}, ${hash}`
 const footer = readFileSync(footerPath, 'utf8')
