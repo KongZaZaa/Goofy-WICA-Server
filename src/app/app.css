@@ -9,7 +9,6 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     display: block;
-    /* min-height: 250dvh; */
 }
 
 main {
@@ -68,15 +67,15 @@ main {
 }
 
 .hero-banner {
-    margin-top: 10px;
-    margin-left: 25px;
+    margin-top: 10dvh;
+    margin-left: 5%;
     width: 45%;
     height: 45%;
 }
 
 .banner {
-    margin-top: 100px;
-    margin-left: 100px;  
+    margin-top: 10dvh;
+    margin-left: 10%;  
     width: 35%;
     height: 35%;
 }
