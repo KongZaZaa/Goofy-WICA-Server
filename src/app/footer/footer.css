@@ -1,20 +1,18 @@
 footer {
     background-color: var(--weathergirl-blue);
     color: var(--weathergirl-white);
-    /* padding: 1rem; */
-    margin-top: 75px;
+    margin-top: 130px;
     display: flex;
 }
 
 .copyright {
-	font-size: 1.5rem;
+	font-size: 3dvw;
 	position: relative;
-	margin: 0px;
-	padding: 5px;
+	padding: 5px 5dvw 5px 5dvw;
 }
 
 .build {
-	font-size: 1.5rem;
+	font-size: 3dvw;
 	margin: 0px;
 	padding: 5px;
 }
