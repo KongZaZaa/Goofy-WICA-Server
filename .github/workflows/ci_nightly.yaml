@@ -32,6 +32,10 @@ jobs:
             type=sha,prefix=,format=short
             type=ref,event=tag
 
+      - name: Compute short SHA
+        id: sha
+        run: echo "short=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
       - name: Build and push
         uses: docker/build-push-action@v6
         with:
@@ -39,5 +43,5 @@ jobs:
           push: true
           build-args: |
             BUILD_TAG=Nightly
-            BUILD_HASH=${{ steps.meta.outputs.version }}
+            BUILD_HASH=${{ steps.sha.outputs.short }}
           tags: ${{ steps.meta.outputs.tags }}
