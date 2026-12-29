@@ -36,4 +36,7 @@ main {
 	box-sizing: border-box;
 	color: white;
 	font-size: 5vw;
+	display: flex;
+	flex-direction: column;
+	min-height: 100dvh;
 }

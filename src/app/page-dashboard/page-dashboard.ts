@@ -5,11 +5,11 @@ import { Statvalue } from "./statvalue/statvalue";
 
 @Component({
 	imports: [NgOptimizedImage, Statvalue],
-	selector: "app-dashboard",
-	styleUrl: "./dashboard.css",
-	templateUrl: "./dashboard.html",
+	selector: "page-dashboard",
+	styleUrl: "./page-dashboard.css",
+	templateUrl: "./page-dashboard.html",
 })
-export class Dashboard {
+export class pageDashboard {
 	private StatUnits = StatUnits;
 	public temMap: boolean = true;
 	public temTimeGraph: boolean = false;

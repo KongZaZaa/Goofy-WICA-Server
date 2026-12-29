@@ -4,8 +4,8 @@ import { RouterLink } from "@angular/router";
 
 @Component({
 	imports: [NgOptimizedImage, RouterLink],
-	selector: "app-landing",
-	styleUrl: "./landing.css",
-	templateUrl: "./landing.html",
+	selector: "page-landing",
+	styleUrl: "./page-landing.css",
+	templateUrl: "./page-landing.html",
 })
-export class Landing {}
+export class pageLanding {}
