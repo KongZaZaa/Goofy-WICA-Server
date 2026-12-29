@@ -1,25 +1,10 @@
 <div class="section-name">Summary</div>
 
 <div class="summary-section">
-	<div class="summary-box">
-		<div class="sb-title">Temperature</div>
-		<span class="sb-current">32℃</span>
-		<span class="sb-change">↑2℃</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Humidity</div>
-		<span class="sb-current">67%</span>
-		<span class="sb-change">↑7%</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Pressure</div>
-		<span class="sb-current">1337mb</span>
-		<span class="sb-change">↓56mb</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Weather Prediction</div>
-		<span class="sb-current">Rain is likely!</span>
-	</div>
+	<app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/>
+	<app-statvalue title="Humidity" [value]="1" [unit]="StatUnits.RH"/>
+	<app-statvalue title="Pressure" [value]="1" [unit]="StatUnits.Pressure"/>
+	<!-- <app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/> -->
 </div>
 
 <div class="section-name">Temperature</div>

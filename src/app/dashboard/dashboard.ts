@@ -1,13 +1,16 @@
 import { NgOptimizedImage } from "@angular/common";
 import { Component } from "@angular/core";
+import { StatUnits } from "../units";
+import { Statvalue } from "./statvalue/statvalue";
 
 @Component({
-	imports: [NgOptimizedImage],
+	imports: [NgOptimizedImage, Statvalue],
 	selector: "app-dashboard",
 	styleUrl: "./dashboard.css",
 	templateUrl: "./dashboard.html",
 })
 export class Dashboard {
+	private StatUnits = StatUnits;
 	public temMap: boolean = true;
 	public temTimeGraph: boolean = false;
 }
