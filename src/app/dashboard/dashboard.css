@@ -3,13 +3,12 @@
 	text-align: center;
 }
 
-.section {
+.summary-section {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 5dvw;
-	margin: 6% auto 0px auto;
+	margin: 6% auto 200px auto;
 	width: 90dvw;
-	filter: drop-shadow(0 4px 8px rgb(0, 0, 0));
 }
 
 .summary-box {
@@ -19,18 +18,69 @@
 	padding: 1vmin;
 }
 
-.s-b-title {
+.sb-title {
 	font-size: 50%;
 	margin-bottom: -5%;
 }
 
-.s-b-current {
+.sb-current {
 	text-align: center;
 	font-size: 120%;
 }
 
-.s-b-change {
+.sb-change {
 	text-align: right;
 	font-size: 50%;
 	margin-top: -5%;
+}
+
+.summary-section {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 5dvw;
+	margin: 6% auto 200px auto;
+	width: 90dvw;
+	filter: drop-shadow(0 4px 8px rgb(0, 0, 0));
+}
+
+.temperature-section {
+	margin: 6% auto 200px auto;
+	width: 90dvw;
+	display: flex;
+	flex-direction: column;
+}
+
+.t-current {
+	text-align: center;
+	font-size: 120%;
+}
+
+.t-change {
+	margin: -2% auto 8% auto;
+	width: 7em;
+	text-align: right;
+	font-size: 50%;
+}
+
+.t-heading {
+	padding: 1% 3% 1% 3%;
+	font-size: 50%;
+	border-radius: 5px;
+	border-width: 0;
+	margin-bottom: 1%;
+	text-align: left;
+	background-color: #7890d350;
+	color: #ffffff;
+	display: flex;
+}
+
+.drop-down-icon {
+	margin-left: auto;
+	height: 1em;
+	width: auto;
+	aspect-ratio: 1;
+}
+
+.t-content {
+	margin: 0 auto 10% auto;
 }
