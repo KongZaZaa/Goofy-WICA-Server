@@ -56,11 +56,11 @@
 
 .billboard-title {
     font-size: 110%;
-    margin-bottom: -3%;
 }
 
 .full-name {
     font-size: 60%;
+    margin-top: -0.7em;
     margin-bottom: 5%;
 }
 
