@@ -1,47 +1,47 @@
 name: CI (Nightly)
 
 on:
-  push:
-    branches: [main]
-    tags: ['*']
+    push:
+        branches: [main]
+        tags: ["*"]
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: write
+    build:
+        runs-on: ubuntu-latest
+        permissions:
+            contents: read
+            packages: write
 
-    steps:
-      - uses: actions/checkout@v4
-        
-      - name: Log into a Container Registry
-        uses: docker/login-action@v3
-        with:
-          registry: ${{ vars.REGISTRY_HOST }}
-          username: ${{ vars.REGISTRY_USERNAME }}
-          password: ${{ secrets.REGISTRY_PASSWORD }}
+        steps:
+            - uses: actions/checkout@v4
 
-      - name: Docker meta
-        id: meta
-        uses: docker/metadata-action@v5
-        with:
-          images: ${{ vars.REGISTRY_HOST }}/wica/frontend
-          tags: |
-            type=raw,value=nightly,enable={{is_default_branch}}
-            type=sha,prefix=,format=short
-            type=ref,event=tag
+            - name: Log into a Container Registry
+              uses: docker/login-action@v3
+              with:
+                  registry: ${{ vars.REGISTRY_HOST }}
+                  username: ${{ vars.REGISTRY_USERNAME }}
+                  password: ${{ secrets.REGISTRY_PASSWORD }}
 
-      - name: Compute short SHA
-        id: sha
-        run: echo "short=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+            - name: Docker meta
+              id: meta
+              uses: docker/metadata-action@v5
+              with:
+                  images: ${{ vars.REGISTRY_HOST }}/wica/frontend
+                  tags: |
+                      type=raw,value=nightly,enable={{is_default_branch}}
+                      type=sha,prefix=,format=short
+                      type=ref,event=tag
 
-      - name: Build and push
-        uses: docker/build-push-action@v6
-        with:
-          context: .
-          push: true
-          build-args: |
-            BUILD_TAG=Nightly
-            BUILD_HASH=${{ steps.sha.outputs.short }}
-          tags: ${{ steps.meta.outputs.tags }}
+            - name: Compute short SHA
+              id: sha
+              run: echo "short=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+
+            - name: Build and push
+              uses: docker/build-push-action@v6
+              with:
+                  context: .
+                  push: true
+                  build-args: |
+                      BUILD_TAG=Nightly
+                      BUILD_HASH=${{ steps.sha.outputs.short }}
+                  tags: ${{ steps.meta.outputs.tags }}

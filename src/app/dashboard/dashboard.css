@@ -1,37 +1,36 @@
 .section-name {
-    margin-top: 50px;
-    text-align: center;
+	margin-top: 50px;
+	text-align: center;
 }
 
 .section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 5dvw;
-    margin: 6% auto 0px auto;
-    width: 90dvw;
-    filter: drop-shadow(0 4px 8px rgb(0, 0, 0));
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 5dvw;
+	margin: 6% auto 0px auto;
+	width: 90dvw;
+	filter: drop-shadow(0 4px 8px rgb(0, 0, 0));
 }
 
 .summary-box {
-    display: flex;
-    flex-direction: column;
-    background-color: #7890d350;
-    padding: 1vmin;
+	display: flex;
+	flex-direction: column;
+	background-color: #7890d350;
+	padding: 1vmin;
 }
 
 .s-b-title {
-    font-size: 50%;
-    margin-bottom: -5%;
+	font-size: 50%;
+	margin-bottom: -5%;
 }
 
 .s-b-current {
-    text-align: center;
-    font-size: 120%;
+	text-align: center;
+	font-size: 120%;
 }
 
 .s-b-change {
-    text-align: right;
-    font-size: 50%;
-    margin-top: -5%;
+	text-align: right;
+	font-size: 50%;
+	margin-top: -5%;
 }
-
