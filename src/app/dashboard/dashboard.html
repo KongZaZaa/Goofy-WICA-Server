@@ -1,25 +1,10 @@
 <div class="section-name">Summary</div>
 
 <div class="summary-section">
-	<div class="summary-box">
-		<div class="sb-title">Temperature</div>
-		<span class="sb-current">32℃</span>
-		<span class="sb-change">↑2℃</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Humidity</div>
-		<span class="sb-current">67%</span>
-		<span class="sb-change">↑7%</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Pressure</div>
-		<span class="sb-current">1337mb</span>
-		<span class="sb-change">↓56mb</span>
-	</div>
-	<div class="summary-box">
-		<div class="sb-title">Weather Prediction</div>
-		<span class="sb-current">Rain is likely!</span>
-	</div>
+	<app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/>
+	<app-statvalue title="Humidity" [value]="1" [unit]="StatUnits.RH"/>
+	<app-statvalue title="Pressure" [value]="1" [unit]="StatUnits.Pressure"/>
+	<!-- <app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/> -->
 </div>
 
 <div class="section-name">Temperature</div>
@@ -29,14 +14,14 @@
 	<span class="t-change">↑2℃</span>
 	<button class="t-heading" (click)="temMap = !temMap">
 		Show Map
-		<img class="drop-down-icon" ngSrc="images/drop down icon.png" alt="▼" width="200" height="200" />
+		<img class="drop-down-icon" ngSrc="images/dropdown.png" alt="▼" width="200" height="200" />
 	</button>
 	@if (temMap) {
 		<div class="t-content">map</div>
 	}
 	<button class="t-heading" (click)="temTimeGraph = !temTimeGraph">
 		Show Time Graph
-		<img class="drop-down-icon" ngSrc="images/drop down icon.png" alt="▼" width="200" height="200" />
+		<img class="drop-down-icon" ngSrc="images/dropdown.png" alt="▼" width="200" height="200" />
 	</button>
 	@if (temTimeGraph) {
 		<div class="t-content">graph</div>

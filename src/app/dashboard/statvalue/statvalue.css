@@ -1,0 +1,24 @@
+.sv-box {
+	display: flex;
+	flex-direction: column;
+	background-color: #7890d350;
+	padding: 1vmin;
+}
+
+.sv-title {
+	margin-top: 0;
+	font-weight: normal;
+	font-size: 50%;
+	margin-bottom: -5%;
+}
+
+.sv-value {
+	text-align: center;
+	font-size: 120%;
+}
+
+.sv-change {
+	text-align: right;
+	font-size: 50%;
+	margin-top: -5%;
+}
