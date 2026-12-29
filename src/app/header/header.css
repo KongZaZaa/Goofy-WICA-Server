@@ -20,21 +20,24 @@
 	color: var(--weathergirl-white);
 }
 
-.home-button {
+.header-img {
 	height: 100%;
-	aspect-ratio: 1 / 1;
+	display: flex;
+	align-items: center;
 }
 
-.header-img {
+.header-img img {
 	filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.5));
+	display: block;
+	height: 100%;
+	width: auto;
+	object-fit: contain;
 }
 
 .header-title {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	flex: 1;
-	min-width: 0;
 	line-height: 1.25;
 }
 
@@ -47,4 +50,9 @@
 .text-subtitle {
 	font-size: clamp(0.75rem, 0.65rem + 0.45vw, 1rem);
 	filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
+}
+
+.header-nav {
+	text-decoration: none;
+	color: inherit;
 }

@@ -29,14 +29,14 @@
 	<span class="t-change">↑2℃</span>
 	<button class="t-heading" (click)="temMap = !temMap">
 		Show Map
-		<img class="drop-down-icon" ngSrc="images/drop down icon.png" alt="▼" width="200" height="200" />
+		<img class="drop-down-icon" ngSrc="images/dropdown.png" alt="▼" width="200" height="200" />
 	</button>
 	@if (temMap) {
 		<div class="t-content">map</div>
 	}
 	<button class="t-heading" (click)="temTimeGraph = !temTimeGraph">
 		Show Time Graph
-		<img class="drop-down-icon" ngSrc="images/drop down icon.png" alt="▼" width="200" height="200" />
+		<img class="drop-down-icon" ngSrc="images/dropdown.png" alt="▼" width="200" height="200" />
 	</button>
 	@if (temTimeGraph) {
 		<div class="t-content">graph</div>
