@@ -19,30 +19,32 @@
     backdrop-filter: blur(8px);
     color: var(--weathergirl-white);
   }
-  
-  .header-img {
-    height: 100%;
-    width: auto;
-    aspect-ratio: 1 / 1;
-    filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.5));
-  }
-  
-  .header-title {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex: 1; 
-    min-width: 0; 
-    line-height: 1.25;
-  }
-  
-  .text-title {
-    font-family: "Oswald", "Arial Narrow", sans-serif;
-    font-size: clamp(1rem, 0.75rem + 1vw, 1.75rem);
-    filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
-  }
-  
-  .text-subtitle {
-    font-size: clamp(0.75rem, 0.65rem + 0.45vw, 1rem);
-    filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
-  }
+
+.home-button {
+  height: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.header-img {
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.5));
+}
+
+.header-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1; 
+  min-width: 0; 
+  line-height: 1.25;
+}
+
+.text-title {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: clamp(1rem, 0.75rem + 1vw, 1.75rem);
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
+}
+
+.text-subtitle {
+  font-size: clamp(0.75rem, 0.65rem + 0.45vw, 1rem);
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
+}
