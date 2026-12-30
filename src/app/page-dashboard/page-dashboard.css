@@ -42,11 +42,23 @@
 	background-color: #7890d350;
 	color: #ffffff;
 	display: flex;
+	font-family:
+		"Oswald",
+		-apple-system,
+		BlinkMacSystemFont,
+		"Segoe UI",
+		Roboto,
+		Helvetica,
+		Arial,
+		sans-serif,
+		"Apple Color Emoji",
+		"Segoe UI Emoji",
+		"Segoe UI Symbol";
 }
 
 .drop-down-icon {
 	margin-left: auto;
-	height: 1em;
+	height: 1.5em;
 	width: auto;
 	aspect-ratio: 1;
 }
