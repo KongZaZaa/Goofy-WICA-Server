@@ -68,11 +68,11 @@
 	margin-left: 0.1dvw;
 	margin-top: 50px;
 	padding: 3% 0% 3% 10%;
-	text-align: Left;
 	background-color: var(--weathergirl-blue);
-	color: var(--weathergirl-white);
+	text-align: Left;
 	font-size: 50%;
 	text-decoration: none;
+	color: inherit;
 }
 
 .hero-banner {

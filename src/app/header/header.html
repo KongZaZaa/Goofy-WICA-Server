@@ -1,7 +1,23 @@
 <div class="header">
-	<img class="header-img" ngSrc="images/logo.png" alt="dsadasdas" width="75" height="75" />
+	<div class="left">
+	<img class="header-img" ngSrc="images/logo.png" alt="웃" width="75" height="75" />
 	<a class="header-title" routerLink="/landing" fragment="top">
 		<span class="text-title">Goofy Engineering Cooperative</span>
 		<span class="text-subtitle">สหกรณ์วิศวกรรมคอมพิวเตอร์และวิศวกรรมไฟฟ้ากูฟฟี่</span>
 	</a>
+
+	</div>
+	<a class="menu-button" (click)="showMenu = !showMenu">
+		<img class="menu-icon" ngSrc="images/menu button.png" alt="≡" width="200" height="200" />
+	</a>
 </div>
+
+@if (showMenu) {
+	<div class="menu">
+		<a class="menu-option" routerLink="/landing" fragment="top" (click)="showMenu = false">Home</a>
+		<a class="menu-option" routerLink="/dashboard" fragment="top" (click)="showMenu = false">Dashboard</a>
+		<a class="menu-option" routerLink="/dashboard" fragment="summary" (click)="showMenu = false">Summary < </a>
+		<a class="menu-option" routerLink="/dashboard" fragment="temperature" (click)="showMenu = false">Temperature < </a>
+		<a class="menu-option" routerLink="/credits" fragment="top" (click)="showMenu = false">Credits</a>
+	</div>
+}

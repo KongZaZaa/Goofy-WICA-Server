@@ -10,8 +10,7 @@
 	--pad-x: 2% + 5px;
 
 	display: flex;
-	align-items: center;
-	gap: 1.5dvw;
+	justify-content: space-between;
 
 	height: var(--header-h);
 	padding: var(--pad-y) var(--pad-x);
@@ -21,10 +20,15 @@
 	color: var(--weathergirl-white);
 }
 
-.header-img {
-	height: 100%;
+.left {
 	display: flex;
 	align-items: center;
+	gap: 1.5dvw;
+}
+
+.header-img {
+	height: 100%;
+	object-fit: contain;
 }
 
 .header-title {
@@ -32,16 +36,42 @@
 	color: inherit;
 	display: flex;
 	flex-direction: column;
-	justify-content: center;
 	line-height: 1.25;
+	filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
 }
 
 .text-title {
 	font-size: min(var(--header-h)/70*25, 5dvw);
-	filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
 }
 
 .text-subtitle {
 	font-size: min(var(--header-h)/70*15, 3dvw);
-	filter: drop-shadow(0 3px 4px rgb(0 0 0 / 0.6));
+}
+
+.menu-button {
+	height: 100%;
+	aspect-ratio: 1;
+}
+
+.menu-icon {
+	height: 50%;
+	width: 50%;
+	margin: 25%;
+}
+
+.menu {
+	width: 100%;
+	position: absolute;
+	text-align: right;
+	display: flex;
+	flex-direction: column;
+	justify-content: right;
+	background-color: var(--weathergirl-blue);
+}
+
+.menu-option {
+	padding-right: 3%;
+	font-size: 40px;
+	text-decoration: none;
+	color: inherit;
 }
