@@ -6,7 +6,7 @@ export enum StatUnits {
 
 export function getUnitText(unit: StatUnits): string {
 	const conversion: Record<StatUnits, string> = {
-		[StatUnits.Temperature]: "°C",
+		[StatUnits.Temperature]: "℃",
 		[StatUnits.RH]: "%",
 		[StatUnits.Pressure]: "mb",
 	}

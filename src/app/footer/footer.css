@@ -8,15 +8,7 @@ footer {
 	background-color: var(--weathergirl-blue);
 	color: var(--weathergirl-white);
 	display: flex;
-}
-
-.copyright {
 	font-size: 3dvw;
 	padding: 5px 5dvw 5px 5dvw;
-}
-
-.build {
-	font-size: 3dvw;
-	margin: 0px;
-	padding: 5px;
+	gap: 5dvw;
 }
