@@ -8,25 +8,13 @@
 	padding-right: 5%;
 	justify-content: center;
 
-	font-family:
-		"Oswald",
-		-apple-system,
-		BlinkMacSystemFont,
-		"Segoe UI",
-		Roboto,
-		Helvetica,
-		Arial,
-		sans-serif,
-		"Apple Color Emoji",
-		"Segoe UI Emoji",
-		"Segoe UI Symbol";
 	box-sizing: border-box;
 	color: white;
 	font-size: 5vw;
 }
 
 .billboard {
-	width: 100dvw;
+	width: 100%;
 	filter: drop-shadow(0 0px 20px rgb(0, 0, 0));
 	display: inline-block;
 	flex-direction: row;
@@ -76,7 +64,7 @@
 	font-size: 50%;
 }
 
-.dashboard-button {
+.redirect-button {
 	margin-left: 0.1dvw;
 	margin-top: 50px;
 	padding: 3% 0% 3% 10%;

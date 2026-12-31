@@ -7,7 +7,7 @@
 		"build": "node scripts/set-build-version.mjs && ng build",
 		"watch": "ng build --watch --configuration development",
 		"test": "ng test",
-		"create": "ng generate component dashboard",
+		"create": "ng generate component page-credits",
 		"format": "prettier --write ."
 	},
 	"private": true,
