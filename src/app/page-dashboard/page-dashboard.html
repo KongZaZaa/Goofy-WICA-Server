@@ -4,7 +4,7 @@
 	<app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/>
 	<app-statvalue title="Humidity" [value]="1" [unit]="StatUnits.RH"/>
 	<app-statvalue title="Pressure" [value]="1" [unit]="StatUnits.Pressure"/>
-	<!-- <app-statvalue title="Temperature" [value]="1" [unit]="StatUnits.Temperature"/> -->
+	<app-statvalue title="Dew Point" [value]="1" [unit]="StatUnits.Temperature"/>
 </div>
 
 <div class="section-name" id="temperature">Temperature</div>
@@ -25,5 +25,12 @@
 	</button>
 	@if (temTimeGraph) {
 		<div class="t-content">graph</div>
+	}
+	<button class="t-heading" (click)="temLove = !temLove">
+		Show Some Love
+		<img class="drop-down-icon" ngSrc="images/dropdown icon.png" alt="▼" width="200" height="200" />
+	</button>
+	@if (temLove) {
+		<div class="t-content">I love you.</div>
 	}
 </div>

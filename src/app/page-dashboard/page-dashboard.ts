@@ -13,4 +13,5 @@ export class pageDashboard {
 	private StatUnits = StatUnits;
 	public temMap: boolean = true;
 	public temTimeGraph: boolean = false;
+	public temLove: boolean = false;
 }
